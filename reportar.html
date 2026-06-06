@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - Reportar Incidente</title>
+</head>
+<body>
+    <header>
+        <img src="assets/img/logo_utm.png" alt="Logo UTM" width="200">
+        <h1>ConcordiaOS - Reporte de Incidentes</h1>
+        <p>Formulario oficial de ingreso de solicitudes de soporte de TI</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Dashboard Principal</a></li>
+            <li><a href="reportar.html">Reportar Incidente</a></li>
+            <li><a href="tickets.html">Bandeja de Tickets</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Reportar Nuevo Incidente Técnico</h2>
+            <p>Complete detalladamente el formulario de incidentes.</p>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Datos del Solicitante</legend>
+                    <p>
+                        <label for="fullName">Nombre Completo del Solicitante:</label><br>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </p>
+                    <p>
+                        <label for="email">Correo Electrónico Institucional:</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Detalles de la Incidencia</legend>
+                    <p>
+                        <label for="title">Título del Incidente / Requerimiento:</label><br>
+                        <input type="text" id="title" name="title" required>
+                    </p>
+                    <p>
+                        <label for="category">Categoría del Problema:</label><br>
+                        <select id="category" name="category" required>
+                            <option value="" disabled selected>Seleccione...</option>
+                            <option value="Red">Red e Internet</option>
+                            <option value="Hardware">Hardware y Equipos</option>
+                            <option value="Software">Software y Programas</option>
+                        </select>
+                    </p>
+                    <p>
+                        Seleccione el nivel de prioridad de su incidente:<br>
+                        <label>
+                            <input type="radio" name="priority" value="Baja" checked> Baja
+                        </label>
+                        <label>
+                            <input type="radio" name="priority" value="Media"> Media
+                        </label>
+                        <label>
+                            <input type="radio" name="priority" value="Alta"> Alta
+                        </label>
+                    </p>
+                    <p>
+                        <label for="description">Descripción (Mínimo 10 caracteres):</label><br>
+                        <textarea id="description" name="description" rows="5" cols="45" minlength="10" required></textarea>
+                    </p>
+                </fieldset>
+                <p>
+                    <button type="reset">Limpiar Formulario</button>
+                    <button type="submit">Enviar Reporte de Incidente</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Contacto de Soporte: soporte@laconcordia.gob.ec</p>
+        <p>&copy; 2026 Universidad Técnica de Manabí. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
